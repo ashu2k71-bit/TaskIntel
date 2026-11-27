@@ -1,0 +1,82 @@
+
+=============================================
+          TASKINTEL
+     Productivity Management System
+=============================================
+1. Add Task
+2. Update Task
+3. Delete Task
+4. Search Task
+5. Display All Tasks
+6. Productivity Analysis
+7. Generate Charts
+8. Exit
+Enter your choice: 
+--- TASKINTEL PRODUCTIVITY ANALYSIS ---
+Total Tasks: 8
+Completed Tasks: 5
+Pending Tasks: 3
+Overdue Tasks: 1
+Completion Rate: 62.50%
+
+Category-wise Completion Rate:
+category
+Academic     50.0
+Learning     50.0
+Personal    100.0
+Work        100.0
+
+Priority-wise Completion Rate:
+priority
+High      75.0
+Low       50.0
+Medium    50.0
+
+Daily Completion Trends:
+completion_date
+2026-11-12    1
+2026-11-17    1
+2026-11-19    1
+2026-11-23    1
+2026-11-25    1
+Freq: D
+
+Weekly Completion Trends:
+completion_date
+2026-11-09/2026-11-15    1
+2026-11-16/2026-11-22    2
+2026-11-23/2026-11-29    2
+Freq: W-SUN
+
+Monthly Completion Trends:
+completion_date
+2026-11    5
+Freq: M
+
+=============================================
+          TASKINTEL
+     Productivity Management System
+=============================================
+1. Add Task
+2. Update Task
+3. Delete Task
+4. Search Task
+5. Display All Tasks
+6. Productivity Analysis
+7. Generate Charts
+8. Exit
+Enter your choice: Charts saved successfully in charts folder.
+
+=============================================
+          TASKINTEL
+     Productivity Management System
+=============================================
+1. Add Task
+2. Update Task
+3. Delete Task
+4. Search Task
+5. Display All Tasks
+6. Productivity Analysis
+7. Generate Charts
+8. Exit
+Enter your choice: Thank you for using TaskIntel!

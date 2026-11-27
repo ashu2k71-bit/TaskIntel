@@ -1,0 +1,302 @@
+
+=============================================
+          TASKINTEL
+     Productivity Management System
+=============================================
+1. Add Task
+2. Update Task
+3. Delete Task
+4. Search Task
+5. Display All Tasks
+6. Productivity Analysis
+7. Generate Charts
+8. Exit
+Enter your choice: Error: Invalid menu choice.
+
+=============================================
+          TASKINTEL
+     Productivity Management System
+=============================================
+1. Add Task
+2. Update Task
+3. Delete Task
+4. Search Task
+5. Display All Tasks
+6. Productivity Analysis
+7. Generate Charts
+8. Exit
+Enter your choice: 
+--- Add New Task ---
+Enter task name: Error: Task name cannot be empty.
+
+=============================================
+          TASKINTEL
+     Productivity Management System
+=============================================
+1. Add Task
+2. Update Task
+3. Delete Task
+4. Search Task
+5. Display All Tasks
+6. Productivity Analysis
+7. Generate Charts
+8. Exit
+Enter your choice: Enter task ID to delete: Error: Task not found.
+
+=============================================
+          TASKINTEL
+     Productivity Management System
+=============================================
+1. Add Task
+2. Update Task
+3. Delete Task
+4. Search Task
+5. Display All Tasks
+6. Productivity Analysis
+7. Generate Charts
+8. Exit
+Enter your choice: Thank you for using TaskIntel!
+
+=============================================
+          TASKINTEL
+     Productivity Management System
+=============================================
+1. Add Task
+2. Update Task
+3. Delete Task
+4. Search Task
+5. Display All Tasks
+6. Productivity Analysis
+7. Generate Charts
+8. Exit
+Enter your choice: No tasks available.
+
+=============================================
+          TASKINTEL
+     Productivity Management System
+=============================================
+1. Add Task
+2. Update Task
+3. Delete Task
+4. Search Task
+5. Display All Tasks
+6. Productivity Analysis
+7. Generate Charts
+8. Exit
+Enter your choice: 
+--- Add New Task ---
+Enter task name: Categories: Academic, Personal, Work, Learning
+Enter category: Priority (High/Medium/Low): Due date (YYYY-MM-DD): Task added successfully!
+
+=============================================
+          TASKINTEL
+     Productivity Management System
+=============================================
+1. Add Task
+2. Update Task
+3. Delete Task
+4. Search Task
+5. Display All Tasks
+6. Productivity Analysis
+7. Generate Charts
+8. Exit
+Enter your choice: Enter task ID: New task name (Enter to keep): New category (Enter to keep): New priority (Enter to keep): New due date (Enter to keep): Status (Pending/Completed): Task updated successfully!
+
+=============================================
+          TASKINTEL
+     Productivity Management System
+=============================================
+1. Add Task
+2. Update Task
+3. Delete Task
+4. Search Task
+5. Display All Tasks
+6. Productivity Analysis
+7. Generate Charts
+8. Exit
+Enter your choice: Enter search keyword: ---------------------------------------------
+Task ID: 1
+Task Name: Test Assignment
+Category: Academic
+Priority: High
+Created: 2026-11-28
+Due Date: 2028-02-29
+Status: Completed
+Completed On: 2026-11-28
+
+=============================================
+          TASKINTEL
+     Productivity Management System
+=============================================
+1. Add Task
+2. Update Task
+3. Delete Task
+4. Search Task
+5. Display All Tasks
+6. Productivity Analysis
+7. Generate Charts
+8. Exit
+Enter your choice: ---------------------------------------------
+Task ID: 1
+Task Name: Test Assignment
+Category: Academic
+Priority: High
+Created: 2026-11-28
+Due Date: 2028-02-29
+Status: Completed
+Completed On: 2026-11-28
+
+=============================================
+          TASKINTEL
+     Productivity Management System
+=============================================
+1. Add Task
+2. Update Task
+3. Delete Task
+4. Search Task
+5. Display All Tasks
+6. Productivity Analysis
+7. Generate Charts
+8. Exit
+Enter your choice: Thank you for using TaskIntel!
+
+=============================================
+          TASKINTEL
+     Productivity Management System
+=============================================
+1. Add Task
+2. Update Task
+3. Delete Task
+4. Search Task
+5. Display All Tasks
+6. Productivity Analysis
+7. Generate Charts
+8. Exit
+Enter your choice: ---------------------------------------------
+Task ID: 1
+Task Name: Test Assignment
+Category: Academic
+Priority: High
+Created: 2026-11-28
+Due Date: 2028-02-29
+Status: Completed
+Completed On: 2026-11-28
+
+=============================================
+          TASKINTEL
+     Productivity Management System
+=============================================
+1. Add Task
+2. Update Task
+3. Delete Task
+4. Search Task
+5. Display All Tasks
+6. Productivity Analysis
+7. Generate Charts
+8. Exit
+Enter your choice: Enter task ID to delete: Task deleted successfully!
+
+=============================================
+          TASKINTEL
+     Productivity Management System
+=============================================
+1. Add Task
+2. Update Task
+3. Delete Task
+4. Search Task
+5. Display All Tasks
+6. Productivity Analysis
+7. Generate Charts
+8. Exit
+Enter your choice: No tasks available.
+
+=============================================
+          TASKINTEL
+     Productivity Management System
+=============================================
+1. Add Task
+2. Update Task
+3. Delete Task
+4. Search Task
+5. Display All Tasks
+6. Productivity Analysis
+7. Generate Charts
+8. Exit
+Enter your choice: Thank you for using TaskIntel!
+
+=============================================
+          TASKINTEL
+     Productivity Management System
+=============================================
+1. Add Task
+2. Update Task
+3. Delete Task
+4. Search Task
+5. Display All Tasks
+6. Productivity Analysis
+7. Generate Charts
+8. Exit
+Enter your choice: 
+--- Add New Task ---
+Enter task name: Categories: Academic, Personal, Work, Learning
+Enter category: Priority (High/Medium/Low): Due date (YYYY-MM-DD): Error: Invalid date.
+
+=============================================
+          TASKINTEL
+     Productivity Management System
+=============================================
+1. Add Task
+2. Update Task
+3. Delete Task
+4. Search Task
+5. Display All Tasks
+6. Productivity Analysis
+7. Generate Charts
+8. Exit
+Enter your choice: 
+--- Add New Task ---
+Enter task name: Categories: Academic, Personal, Work, Learning
+Enter category: Priority (High/Medium/Low): Error: Invalid priority.
+
+=============================================
+          TASKINTEL
+     Productivity Management System
+=============================================
+1. Add Task
+2. Update Task
+3. Delete Task
+4. Search Task
+5. Display All Tasks
+6. Productivity Analysis
+7. Generate Charts
+8. Exit
+Enter your choice: No tasks available for analysis.
+
+=============================================
+          TASKINTEL
+     Productivity Management System
+=============================================
+1. Add Task
+2. Update Task
+3. Delete Task
+4. Search Task
+5. Display All Tasks
+6. Productivity Analysis
+7. Generate Charts
+8. Exit
+Enter your choice: No tasks available for charts.
+
+=============================================
+          TASKINTEL
+     Productivity Management System
+=============================================
+1. Add Task
+2. Update Task
+3. Delete Task
+4. Search Task
+5. Display All Tasks
+6. Productivity Analysis
+7. Generate Charts
+8. Exit
+Enter your choice: Thank you for using TaskIntel!
+File handling error: [Errno 21] Is a directory: '/var/folders/tn/5qngyfnx41n3pdjv384srdb80000gn/T/tmp.xyauIzC12I/tasks.csv'
